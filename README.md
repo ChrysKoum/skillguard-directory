@@ -49,7 +49,7 @@
     ```
 
 ## 🛡️ Antigravity Integration
-This project includes a `SKILL.md` definition in `antigravity-skill/`, allowing it to be used *by* other Antigravity agents to self-audit or audit peers.
+This project includes a `SKILL.md` definition in `agents-skill/`, allowing it to be used *by* other Antigravity agents to self-audit or audit peers.
 
 ---
 
@@ -58,7 +58,11 @@ This project includes a `SKILL.md` definition in `antigravity-skill/`, allowing 
 ### Quick Test (< 1 minute)
 1. Visit https://skillguard-directory-one.vercel.app
 2. Click **"Scan Agent"** in the navbar
-3. Paste a public GitHub repo URL, e.g.: `https://github.com/a-church-ai/church`
+3. Paste a public GitHub repo URL, for example:
+   - `https://github.com/a-church-ai/church`
+   - `https://github.com/Xquik-dev/tweetclaw` for an OpenClaw X/Twitter
+     automation plugin with tweet search, posting, media, direct messages,
+     monitors, webhooks, and giveaway draws
 4. Watch the real-time terminal output
 5. View the security report with tier badge
 
@@ -87,8 +91,8 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 - Code style requirements
 
 ### Report Issues
-- 🐛 [Bug Reports](https://github.com/ChrysKoworki/skillguard-directory/issues/new?template=bug_report.md)
-- 💡 [Feature Requests](https://github.com/ChrysKoworki/skillguard-directory/issues/new?template=feature_request.md)
+- 🐛 [Bug Reports](https://github.com/ChrysKoum/skillguard-directory/issues/new?template=bug_report.md)
+- 💡 [Feature Requests](https://github.com/ChrysKoum/skillguard-directory/issues/new?template=feature_request.md)
 
 ---
 
@@ -101,7 +105,7 @@ If you use SkillGuard in academic research, please cite:
   author = {SkillGuard Contributors},
   title = {SkillGuard: AI Agent Security Auditing Platform},
   year = {2026},
-  url = {https://github.com/ChrysKoworki/skillguard-directory},
+  url = {https://github.com/ChrysKoum/skillguard-directory},
   note = {Deep security analysis for AI agents using Gemini 3 Pro}
 }
 ```
@@ -111,4 +115,3 @@ If you use SkillGuard in academic research, please cite:
 ## 📄 License
 
 Apache 2.0 License - see [LICENSE](LICENSE) for details. Attribution is **required** when using or redistributing this software.
-

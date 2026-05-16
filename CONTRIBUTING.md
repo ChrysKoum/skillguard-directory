@@ -24,7 +24,7 @@ We welcome feature suggestions! Please describe:
 ### Setting Up Development Environment
 ```bash
 # Clone the repository
-git clone https://github.com/ChrysKoworki/skillguard-directory.git
+git clone https://github.com/ChrysKoum/skillguard-directory.git
 cd skillguard-directory
 
 # Install dependencies
@@ -76,14 +76,14 @@ If you use SkillGuard in academic research or publications, please cite:
   author = {SkillGuard Contributors},
   title = {SkillGuard: AI Agent Security Auditing Platform},
   year = {2024},
-  url = {https://github.com/ChrysKoworki/skillguard-directory},
+  url = {https://github.com/ChrysKoum/skillguard-directory},
   note = {Deep security analysis for AI agents using Gemini 3 Pro}
 }
 ```
 
 ### APA Style
 ```
-SkillGuard Contributors. (2024). SkillGuard: AI Agent Security Auditing Platform [Computer software]. https://github.com/ChrysKoworki/skillguard-directory
+SkillGuard Contributors. (2024). SkillGuard: AI Agent Security Auditing Platform [Computer software]. https://github.com/ChrysKoum/skillguard-directory
 ```
 
 ### In-Text Citation
@@ -93,7 +93,7 @@ SkillGuard Contributors. (2024). SkillGuard: AI Agent Security Auditing Platform
 
 ## 💬 Community
 
-- **Issues**: [GitHub Issues](https://github.com/ChrysKoworki/skillguard-directory/issues)
+- **Issues**: [GitHub Issues](https://github.com/ChrysKoum/skillguard-directory/issues)
 - **Discussions**: Use GitHub Discussions for questions and ideas
 
 ## 🙏 Acknowledgments
